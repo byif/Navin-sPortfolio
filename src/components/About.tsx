@@ -50,9 +50,17 @@ const About = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 gradient-text">
             About Me
           </h2>
-          <p className="text-center text-muted-foreground mb-16 max-w-2xl mx-auto">
-            3rd-year BTech CSE – AIML student passionate about leveraging AI to solve real-world problems
-          </p>
+         <p className="text-center text-muted-foreground mb-16 max-w-3xl mx-auto leading-relaxed text-lg">
+  I am <span className="font-semibold text-primary">Naveen</span>, a passionate AI & Machine Learning developer currently 
+  pursuing my BTech in Computer Science (AIML). I specialize in building intelligent systems that solve real-world problems 
+  through modern machine learning, deep learning, and full-stack development. I love transforming ideas into scalable 
+  applications with clean UI, optimized ML models, and efficient backend architecture.
+  <br /><br />
+  I have hands-on experience working on AI-powered applications including resume screening systems, career prediction 
+  platforms, face-recognition-based intruder detection systems, interview monitoring tools, and smart automated dashboards. 
+  My approach blends elegant frontend design with powerful machine learning pipelines, ensuring smooth, end-to-end, 
+  production-ready functionality.
+</p>
 
           <div className="mb-20">
             <h3 className="text-3xl font-bold mb-8 gradient-text text-center">What I'm Interested In</h3>
