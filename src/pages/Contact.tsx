@@ -27,20 +27,20 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "naveen@example.com",
+      value: "navinladdu803@gmail.com",
       link: "mailto:naveen@example.com"
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/naveen",
-      link: "https://linkedin.com"
+      value: "Connect in linkedin",
+      link: "https://www.linkedin.com/in/d-naveen-61310727a/"
     },
     {
       icon: Github,
       label: "GitHub",
-      value: "github.com/naveen",
-      link: "https://github.com"
+      value: "Colaborate in github",
+      link: "https://github.com/byif"
     },
     {
       icon: MapPin,
